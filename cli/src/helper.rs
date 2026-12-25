@@ -13,5 +13,5 @@ pub fn serialize(msg: &Message) -> Result<Bytes, AppError> {
 }
 
 pub fn deserialize(msg: Bytes) -> Result<Message, AppError> {
-    Ok(wincode::deserialize(&msg[4..])?)
+    Ok(wincode::deserialize(&msg)?)
 }
